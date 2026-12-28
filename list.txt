@@ -1,4 +1,3 @@
-IPTV,#genre#
 #EXTM3U
 #EXTINF:30,CCTV1
 http://173.208.212.130:8181/720p/cctv1.m3u8
